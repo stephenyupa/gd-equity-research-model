@@ -162,3 +162,45 @@ Corporate:
     # value bridge in dcf.py — must be the actual reported balance, not a
     # rounded or estimated figure.
     null
+
+Valuation:
+  # Added when dcf.py was built. These are genuine judgment calls (unlike
+  # the operating assumptions above, they can't be pinned to a single
+  # "what did GD report" fact) but real, sourced market reference points
+  # are cited below so you're choosing from real data, not a blank page.
+  beta:
+    # TODO: equity beta to use in CAPM.
+    # Driver/reference: two public sources checked 2026-08-17, both 5-year
+    # lookback: stockanalysis.com shows 0.33, finbox shows 0.40. Both
+    # notably low for a defense prime -- plausible given GD's
+    # government-backed, relatively countercyclical revenue base, but the
+    # exact lookback window/frequency changes this meaningfully. Pick a
+    # source and window deliberately, don't average blindly.
+    null
+  equity_risk_premium:
+    # TODO: equity risk premium for CAPM.
+    # Reference: Damodaran's implied ERP for the U.S., January 2026
+    # estimate, was 4.23% (pages.stern.nyu.edu/~adamodar, checked
+    # 2026-08-17). This is the standard citable source for this input but
+    # is a point-in-time estimate on his update cycle, not a live feed.
+    null
+  risk_free_rate:
+    # TODO: risk-free rate for CAPM (and the WACC build generally).
+    # Reference: 10-Year Treasury Constant Maturity Rate (FRED series
+    # DGS10) was 4.68% on 2026-08-14, the most recent trading day
+    # available when checked 2026-08-17. This moves daily -- decide
+    # whether to use a spot rate or a smoothed average, and re-check
+    # before finalizing.
+    null
+  terminal_growth_rate:
+    # TODO: perpetuity growth rate for the Gordon growth terminal value.
+    # Driver: should not exceed long-run nominal GDP growth; needs to be
+    # your own judgment call, not a market-sourced figure.
+    null
+  exit_ev_ebitda_multiple:
+    # TODO: exit EV/EBITDA multiple for the alternative terminal value
+    # method.
+    # Driver: should be benchmarked against defense-prime and/or
+    # business-aviation trading comps at the point you build sotp.py --
+    # not chosen in isolation here.
+    null

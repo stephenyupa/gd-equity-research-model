@@ -295,7 +295,11 @@ def check_forecast_inputs_ready(assumptions: dict | None = None) -> list[str]:
     """
     if assumptions is None:
         assumptions = load_assumptions()
-    missing = _find_nulls(assumptions)
+    # Valuation.* (beta, ERP, terminal growth, exit multiple) are dcf.py's
+    # inputs, not needed to build the operating 3-statement forecast --
+    # excluded here so this list means "what statements.py itself needs."
+    operating_assumptions = {k: v for k, v in assumptions.items() if k != "Valuation"}
+    missing = _find_nulls(operating_assumptions)
 
     if SEGMENTS_MANUAL_CSV.exists():
         seg_df = pd.read_csv(SEGMENTS_MANUAL_CSV)
