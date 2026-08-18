@@ -134,6 +134,15 @@ Corporate:
     # Driver: funded status and any minimum funding requirement disclosed
     # in the pension footnote — a real cash outflow, not a P&L-only item.
     null
+  dividend_per_share_growth:
+    # TODO: annual dividend-per-share growth rate, by forecast year (or a
+    # flat $/share schedule, if you'd rather set it that way).
+    # Driver: needed to project dividends paid (a real cash outflow) for
+    # the cash flow statement and the equity roll-forward — added here
+    # because building statements.py's forecast section surfaced that the
+    # original template had no dividend input at all. Check against GD's
+    # actual dividend history/growth streak, don't assume a rate.
+    null
   buyback_pace:
     # TODO: share repurchase dollars (or % of FCF), by forecast year.
     # Driver: historical capital allocation pattern and any disclosed
