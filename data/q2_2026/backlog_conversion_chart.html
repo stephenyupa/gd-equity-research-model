@@ -1,0 +1,205 @@
+<title>GD Backlog Conversion</title>
+<style>
+.viz-root {
+  color-scheme: light;
+  --surface-1:      #fcfcfb;
+  --surface-2:      #f3f2ef;
+  --text-primary:   #0b0b0b;
+  --text-secondary: #52514e;
+  --text-muted:     #7a7972;
+  --border:         #e4e2dc;
+  --series-1:       #2a78d6; /* Aerospace */
+  --series-2:       #eb6834; /* Marine Systems */
+  --series-3:       #1baf7a; /* Combat Systems */
+  --series-4:       #eda100; /* Technologies */
+  --status-critical:#e34948;
+}
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) .viz-root {
+    color-scheme: dark;
+    --surface-1:      #1a1a19;
+    --surface-2:      #232322;
+    --text-primary:   #ffffff;
+    --text-secondary: #c3c2b7;
+    --text-muted:     #8f8e85;
+    --border:         #34332f;
+    --series-1:       #3987e5;
+    --series-2:       #d95926;
+    --series-3:       #199e70;
+    --series-4:       #c98500;
+    --status-critical:#e66767;
+  }
+}
+:root[data-theme="dark"] .viz-root {
+  color-scheme: dark;
+  --surface-1:      #1a1a19;
+  --surface-2:      #232322;
+  --text-primary:   #ffffff;
+  --text-secondary: #c3c2b7;
+  --text-muted:     #8f8e85;
+  --border:         #34332f;
+  --series-1:       #3987e5;
+  --series-2:       #d95926;
+  --series-3:       #199e70;
+  --series-4:       #c98500;
+  --status-critical:#e66767;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--surface-1); color: var(--text-primary); font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+.viz-root { max-width: 920px; margin: 0 auto; padding: 32px 24px 40px; }
+h1 { font-size: 20px; font-weight: 650; margin: 0 0 4px; }
+.subtitle { color: var(--text-secondary); font-size: 13.5px; margin: 0 0 24px; line-height: 1.5; }
+.chart-wrap { position: relative; }
+svg { width: 100%; height: auto; overflow: visible; }
+.gridline { stroke: var(--border); stroke-width: 1; }
+.axis-label { fill: var(--text-muted); font-size: 11px; }
+.series-line { fill: none; stroke-width: 2; stroke-linecap: round; }
+.series-dot { stroke: var(--surface-1); stroke-width: 2; }
+.end-label { font-size: 12px; font-weight: 600; }
+.end-label-sub { font-size: 10.5px; fill: var(--text-muted); font-weight: 400; }
+.legend { display: flex; gap: 18px; flex-wrap: wrap; margin: 18px 0 4px; font-size: 12.5px; }
+.legend-item { display: flex; align-items: center; gap: 6px; color: var(--text-secondary); }
+.swatch { width: 12px; height: 12px; border-radius: 3px; flex: none; }
+.tooltip {
+  position: absolute; pointer-events: none; background: var(--surface-2); border: 1px solid var(--border);
+  border-radius: 8px; padding: 10px 12px; font-size: 12px; line-height: 1.6; box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+  opacity: 0; transition: opacity 0.1s; min-width: 150px; z-index: 10;
+}
+.tooltip .t-quarter { font-weight: 650; margin-bottom: 4px; color: var(--text-primary); }
+.tooltip-row { display: flex; justify-content: space-between; gap: 14px; }
+.crosshair { stroke: var(--text-muted); stroke-width: 1; stroke-dasharray: 3 3; opacity: 0; }
+.hit-col { fill: transparent; }
+.note { margin-top: 22px; font-size: 12.5px; color: var(--text-secondary); line-height: 1.6; }
+.note b { color: var(--text-primary); }
+.source { margin-top: 14px; font-size: 11px; color: var(--text-muted); }
+table.data-table { width: 100%; border-collapse: collapse; margin-top: 28px; font-size: 12.5px; }
+table.data-table caption { text-align: left; font-size: 13px; font-weight: 650; margin-bottom: 8px; color: var(--text-primary); }
+table.data-table th, table.data-table td { padding: 7px 10px; text-align: right; border-bottom: 1px solid var(--border); }
+table.data-table th:first-child, table.data-table td:first-child { text-align: left; }
+table.data-table th { color: var(--text-muted); font-weight: 600; font-size: 11px; text-transform: uppercase; letter-spacing: 0.02em; }
+details summary { cursor: pointer; font-size: 12.5px; color: var(--text-secondary); margin-top: 20px; }
+</style>
+
+<div class="viz-root">
+  <h1>Combat Systems backlog conversion has not accelerated</h1>
+  <p class="subtitle">Trailing-4-quarter segment revenue &divide; segment backlog at the start of that window, by segment, over the last 8 quarters. A rising line means revenue is catching up to backlog; a flat line means the gap is holding.</p>
+
+  <div class="chart-wrap">
+    <svg id="chart" viewBox="0 0 880 400" preserveAspectRatio="xMidYMid meet"></svg>
+    <div class="tooltip" id="tooltip"></div>
+  </div>
+
+  <div class="legend" id="legend"></div>
+
+  <div class="note">
+    <b>Combat Systems (aqua)</b> is the one line that hasn't moved: 0.59x at 3Q24, bottomed at 0.51x in 3Q25, still only 0.57x at 2Q26 &mdash; two years of data show no acceleration, despite backlog up 77% YoY as of Q2 2026. <b>Aerospace (blue)</b> moved the other way, rising from 0.51x to 0.70x as deliveries and services revenue caught up to backlog. <b>Marine Systems (orange)</b> rose through 1Q26 then dropped in 2Q26 as a large contract award reset the opening-backlog base faster than revenue could follow. <b>Technologies (yellow)</b> sits near 1x throughout, consistent with its much shorter backlog duration.
+  </div>
+
+  <details>
+    <summary>Show underlying data</summary>
+    <table class="data-table" id="data-table"></table>
+  </details>
+
+  <p class="source">Source: General Dynamics quarterly press releases, Q3 2024 &ndash; Q2 2026 (segment revenue and backlog exhibits), cross-checked against year-ago columns in each release. See data/q2_2026/quarterly_segment_series.csv and backlog_conversion_rates.csv. Opening backlog for each point is the segment's total backlog at the end of the quarter 4 quarters prior.</p>
+</div>
+
+<script>
+const quarters = ["3Q24","4Q24","1Q25","2Q25","3Q25","4Q25","1Q26","2Q26"];
+const series = {
+  Aerospace:      { color: "var(--series-1)", values: [0.511, 0.550, 0.593, 0.615, 0.660, 0.666, 0.703, 0.695] },
+  "Marine Systems": { color: "var(--series-2)", values: [0.289, 0.313, 0.331, 0.372, 0.392, 0.420, 0.455, 0.338] },
+  "Combat Systems": { color: "var(--series-3)", values: [0.594, 0.619, 0.581, 0.544, 0.507, 0.545, 0.553, 0.565] },
+  Technologies:   { color: "var(--series-4)", values: [1.028, 1.030, 0.992, 1.022, 0.936, 0.955, 0.948, 0.967] },
+};
+const W = 880, H = 400, marginL = 46, marginR = 130, marginT = 20, marginB = 40;
+const plotW = W - marginL - marginR, plotH = H - marginT - marginB;
+const yMin = 0.2, yMax = 1.1;
+const xStep = plotW / (quarters.length - 1);
+
+function xPos(i) { return marginL + i * xStep; }
+function yPos(v) { return marginT + plotH - ((v - yMin) / (yMax - yMin)) * plotH; }
+
+const svg = document.getElementById("chart");
+const ns = "http://www.w3.org/2000/svg";
+function el(tag, attrs) {
+  const e = document.createElementNS(ns, tag);
+  for (const k in attrs) e.setAttribute(k, attrs[k]);
+  return e;
+}
+
+// gridlines + y labels
+const yTicks = [0.2, 0.4, 0.6, 0.8, 1.0];
+yTicks.forEach(t => {
+  svg.appendChild(el("line", { class: "gridline", x1: marginL, x2: W - marginR, y1: yPos(t), y2: yPos(t) }));
+  const lbl = el("text", { class: "axis-label", x: marginL - 8, y: yPos(t) + 4, "text-anchor": "end" });
+  lbl.textContent = t.toFixed(1) + "x";
+  svg.appendChild(lbl);
+});
+
+// x labels
+quarters.forEach((q, i) => {
+  const lbl = el("text", { class: "axis-label", x: xPos(i), y: H - marginB + 20, "text-anchor": "middle" });
+  lbl.textContent = q;
+  svg.appendChild(lbl);
+});
+
+// lines + dots
+const legend = document.getElementById("legend");
+Object.entries(series).forEach(([name, s]) => {
+  const pts = s.values.map((v, i) => `${xPos(i)},${yPos(v)}`).join(" ");
+  svg.appendChild(el("polyline", { class: "series-line", points: pts, stroke: s.color }));
+  s.values.forEach((v, i) => {
+    svg.appendChild(el("circle", { class: "series-dot", cx: xPos(i), cy: yPos(v), r: 4, fill: s.color }));
+  });
+  // end label
+  const lastI = s.values.length - 1;
+  const lab = el("text", { class: "end-label", x: xPos(lastI) + 10, y: yPos(s.values[lastI]) + 4, fill: s.color });
+  lab.textContent = name + " " + s.values[lastI].toFixed(2) + "x";
+  svg.appendChild(lab);
+
+  const li = document.createElement("div");
+  li.className = "legend-item";
+  li.innerHTML = `<span class="swatch" style="background:${s.color}"></span>${name}`;
+  legend.appendChild(li);
+});
+
+// hover crosshair + tooltip
+const tooltip = document.getElementById("tooltip");
+const crosshair = el("line", { class: "crosshair", y1: marginT, y2: H - marginB });
+svg.appendChild(crosshair);
+const hitCols = quarters.map((q, i) => {
+  const r = el("rect", { class: "hit-col", x: xPos(i) - xStep / 2, y: marginT, width: xStep, height: plotH });
+  svg.appendChild(r);
+  return r;
+});
+hitCols.forEach((r, i) => {
+  r.addEventListener("mouseenter", () => {
+    crosshair.setAttribute("x1", xPos(i));
+    crosshair.setAttribute("x2", xPos(i));
+    crosshair.style.opacity = 1;
+    let rows = Object.entries(series).map(([name, s]) =>
+      `<div class="tooltip-row"><span>${name}</span><span>${s.values[i].toFixed(3)}x</span></div>`
+    ).join("");
+    tooltip.innerHTML = `<div class="t-quarter">${quarters[i]}</div>${rows}`;
+    tooltip.style.opacity = 1;
+    const svgRect = svg.getBoundingClientRect();
+    const scale = svgRect.width / W;
+    tooltip.style.left = (xPos(i) * scale + 16) + "px";
+    tooltip.style.top = (marginT * scale) + "px";
+  });
+  r.addEventListener("mouseleave", () => {
+    crosshair.style.opacity = 0;
+    tooltip.style.opacity = 0;
+  });
+});
+
+// data table
+const table = document.getElementById("data-table");
+let thead = "<caption>Conversion rate by segment (TTM revenue / opening backlog)</caption><tr><th>Quarter</th>" +
+  Object.keys(series).map(n => `<th>${n}</th>`).join("") + "</tr>";
+let tbody = quarters.map((q, i) =>
+  "<tr><td>" + q + "</td>" + Object.values(series).map(s => `<td>${s.values[i].toFixed(3)}x</td>`).join("") + "</tr>"
+).join("");
+table.innerHTML = thead + tbody;
+</script>

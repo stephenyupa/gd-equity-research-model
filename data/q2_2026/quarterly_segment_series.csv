@@ -1,0 +1,53 @@
+quarter,segment,revenue,backlog_end_of_quarter,source
+2Q23,Aerospace,,19497,GD_Q2_2024_press_release.htm (year-ago backlog column)
+2Q23,Marine_Systems,,43728,GD_Q2_2024_press_release.htm (year-ago backlog column)
+2Q23,Combat_Systems,,15067,GD_Q2_2024_press_release.htm (year-ago backlog column)
+2Q23,Technologies,,13065,GD_Q2_2024_press_release.htm (year-ago backlog column)
+3Q23,Aerospace,,20059,GD_Q3_2024_press_release.htm (year-ago backlog column)
+3Q23,Marine_Systems,,47722,GD_Q3_2024_press_release.htm (year-ago backlog column)
+3Q23,Combat_Systems,,15094,GD_Q3_2024_press_release.htm (year-ago backlog column)
+3Q23,Technologies,,12685,GD_Q3_2024_press_release.htm (year-ago backlog column)
+4Q23,Aerospace,2744,20454,GD_Q4_2024_press_release.htm (year-ago backlog column)
+4Q23,Marine_Systems,3408,45896,GD_Q4_2024_press_release.htm (year-ago backlog column)
+4Q23,Combat_Systems,2364,14537,GD_Q4_2024_press_release.htm (year-ago backlog column)
+4Q23,Technologies,3152,12740,GD_Q4_2024_press_release.htm (year-ago backlog column)
+1Q24,Aerospace,2084,20545,GD_Q1_2025_press_release.htm (year-ago columns) and GD_Q2_2024_press_release.htm (backlog cross-check)
+1Q24,Marine_Systems,3331,44126,GD_Q1_2025_press_release.htm (year-ago columns) and GD_Q2_2024_press_release.htm (backlog cross-check)
+1Q24,Combat_Systems,2102,15609,GD_Q1_2025_press_release.htm (year-ago columns) and GD_Q2_2024_press_release.htm (backlog cross-check)
+1Q24,Technologies,3214,13454,GD_Q1_2025_press_release.htm (year-ago columns) and GD_Q2_2024_press_release.htm (backlog cross-check)
+2Q24,Aerospace,2940,20037,GD_Q2_2024_press_release.htm
+2Q24,Marine_Systems,3453,41348,GD_Q2_2024_press_release.htm
+2Q24,Combat_Systems,2288,16676,GD_Q2_2024_press_release.htm
+2Q24,Technologies,3295,13240,GD_Q2_2024_press_release.htm
+3Q24,Aerospace,2482,19796,GD_Q3_2024_press_release.htm
+3Q24,Marine_Systems,3599,40471,GD_Q3_2024_press_release.htm
+3Q24,Combat_Systems,2212,17971,GD_Q3_2024_press_release.htm
+3Q24,Technologies,3378,14396,GD_Q3_2024_press_release.htm
+4Q24,Aerospace,3743,19693,GD_Q4_2024_press_release.htm and GD_Q1_2025_press_release.htm cross-check
+4Q24,Marine_Systems,3960,39818,GD_Q4_2024_press_release.htm and GD_Q1_2025_press_release.htm cross-check
+4Q24,Combat_Systems,2395,16980,GD_Q4_2024_press_release.htm and GD_Q1_2025_press_release.htm cross-check
+4Q24,Technologies,3240,14106,GD_Q4_2024_press_release.htm and GD_Q1_2025_press_release.htm cross-check
+1Q25,Aerospace,3026,18999,GD_Q1_2025_press_release.htm
+1Q25,Marine_Systems,3589,38373,GD_Q1_2025_press_release.htm
+1Q25,Combat_Systems,2176,16928,GD_Q1_2025_press_release.htm
+1Q25,Technologies,3432,14357,GD_Q1_2025_press_release.htm
+2Q25,Aerospace,3062,19903,GD_Q2_2026_press_release.pdf Exhibit C/H (prior-year column) and GD_Q3_2025_press_release.htm cross-check
+2Q25,Marine_Systems,4220,52972,GD_Q2_2026_press_release.pdf Exhibit C/H (prior-year column) and GD_Q3_2025_press_release.htm cross-check
+2Q25,Combat_Systems,2283,16577,GD_Q2_2026_press_release.pdf Exhibit C/H (prior-year column) and GD_Q3_2025_press_release.htm cross-check
+2Q25,Technologies,3476,14230,GD_Q2_2026_press_release.pdf Exhibit C/H (prior-year column) and GD_Q3_2025_press_release.htm cross-check
+3Q25,Aerospace,3234,20607,GD_Q3_2025_press_release.htm
+3Q25,Marine_Systems,4096,53611,GD_Q3_2025_press_release.htm
+3Q25,Combat_Systems,2252,18702,GD_Q3_2025_press_release.htm
+3Q25,Technologies,3325,16937,GD_Q3_2025_press_release.htm
+4Q25,Aerospace,3788,21828,GD_Q4_2025_press_release.htm
+4Q25,Marine_Systems,4818,52340,GD_Q4_2025_press_release.htm
+4Q25,Combat_Systems,2535,27218,GD_Q4_2025_press_release.htm
+4Q25,Technologies,3238,16660,GD_Q4_2025_press_release.htm
+1Q26,Aerospace,3279,23307,"derived (H1_2026 minus Q2_2026, see segment_actuals.csv) and GD_Q2_2026_press_release.pdf Exhibit H (backlog)"
+1Q26,Marine_Systems,4343,63971,"derived (H1_2026 minus Q2_2026, see segment_actuals.csv) and GD_Q2_2026_press_release.pdf Exhibit H (backlog)"
+1Q26,Combat_Systems,2283,26915,"derived (H1_2026 minus Q2_2026, see segment_actuals.csv) and GD_Q2_2026_press_release.pdf Exhibit H (backlog)"
+1Q26,Technologies,3576,17687,"derived (H1_2026 minus Q2_2026, see segment_actuals.csv) and GD_Q2_2026_press_release.pdf Exhibit H (backlog)"
+2Q26,Aerospace,3525,23977,GD_Q2_2026_press_release.pdf Exhibit C/H
+2Q26,Marine_Systems,4660,65182,GD_Q2_2026_press_release.pdf Exhibit C/H
+2Q26,Combat_Systems,2290,29350,GD_Q2_2026_press_release.pdf Exhibit C/H
+2Q26,Technologies,3619,17989,GD_Q2_2026_press_release.pdf Exhibit C/H
