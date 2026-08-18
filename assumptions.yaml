@@ -1,0 +1,155 @@
+# assumptions.yaml — every forecast input for the GD model.
+#
+# Every value below is null. That is intentional, not a placeholder to be
+# auto-filled later by code: no script in this repo is permitted to choose
+# a number here. statements.py reads this file and will refuse to build a
+# forecast year while a value it needs is still null.
+#
+# Fill these in yourself, in order (Aerospace/Marine/Combat/Technologies
+# first, since they drive the bottom-up consolidated forecast; Corporate
+# last, since some of it — e.g. share count, net debt — should start from
+# the most recent actual and only move where you have a specific reason).
+#
+# forecast_years defines the 5-year forecast horizon. Historicals come only
+# from data/financials.csv / segments.py output, never from this file.
+
+forecast_years: [2026, 2027, 2028, 2029, 2030]
+
+Aerospace:
+  gulfstream_unit_deliveries_by_model:
+    # TODO: units delivered per year, by model (G500/G600/G700/G800 etc).
+    # Driver: the core physical driver of Aerospace revenue — GD reports
+    # deliveries by model in the 10-K MD&A. Everything else in this segment
+    # (revenue, aftermarket) scales off delivery cadence and mix.
+    null
+  average_unit_price:
+    # TODO: average sale price realized per delivered unit, by model.
+    # Driver: combined with unit deliveries, sets Aerospace equipment
+    # revenue. Mix shift toward G700/G800 vs G500/G600 moves this a lot.
+    null
+  aftermarket_services_growth:
+    # TODO: annual growth rate for Aerospace aftermarket/services revenue.
+    # Driver: recurring, higher-margin revenue tied to the size of the
+    # in-service fleet, not to current-year deliveries — grows off a
+    # different base than equipment sales.
+    null
+  segment_margin:
+    # TODO: Aerospace segment operating margin, by forecast year.
+    # Driver: mix of equipment vs. aftermarket revenue, ramp costs on new
+    # models (e.g. G700 program), and pricing.
+    null
+
+Marine_Systems:
+  revenue_growth:
+    # TODO: annual revenue growth rate, tied to submarine build rate
+    # (Columbia-class, Virginia-class) and any shipyard capacity expansion.
+    # Driver: Marine Systems revenue is program-driven, not market-driven —
+    # tie this explicitly to disclosed build-rate/production commitments,
+    # not a trend extrapolation.
+    null
+  segment_margin:
+    # TODO: Marine Systems segment operating margin, by forecast year.
+    # Driver: margin here has been pressured by labor availability and
+    # supply chain issues in recent years — do NOT assume reversion to an
+    # older historical average without a specific, stated reason (e.g. a
+    # disclosed program milestone or cost-recovery event). If you assume
+    # reversion, write down why.
+    null
+
+Combat_Systems:
+  artillery_production_rate_155mm:
+    # TODO: 155mm artillery shell production rate (units/month or /year)
+    # and the ramp schedule to any announced target capacity.
+    # Driver: a specific, disclosed Army production-rate ramp — this is a
+    # named, trackable program driver, not a generic volume assumption.
+    null
+  international_armored_vehicle_orders:
+    # TODO: order backlog / expected award value for international
+    # armored vehicle programs (by country/program where disclosed).
+    # Driver: lumpy, contract-award-driven revenue distinct from the
+    # steady domestic production base — model separately, don't smooth it
+    # into a blended growth rate.
+    null
+  gdels_european_revenue:
+    # TODO: GDELS (General Dynamics European Land Systems) revenue,
+    # separated from the rest of Combat Systems if disclosed at that level.
+    # Driver: European defense spending cycle differs from the U.S. cycle
+    # (NATO rearmament dynamics) — keep it as its own line if the filings
+    # support the split.
+    null
+  segment_margin:
+    # TODO: Combat Systems segment operating margin, by forecast year.
+    # Driver: production rate ramp economics, fixed-cost absorption at
+    # higher volumes, and contract mix (cost-plus vs. fixed-price).
+    null
+
+Technologies:
+  book_to_bill:
+    # TODO: book-to-bill ratio, by forecast year.
+    # Driver: leading indicator for Technologies revenue — GD reports this
+    # explicitly; a ratio persistently >1 signals backlog growth ahead of
+    # revenue recognition.
+    null
+  revenue_growth:
+    # TODO: annual revenue growth rate for the Technologies segment.
+    # Driver: should be informed by book_to_bill trend above, not set
+    # independently of it.
+    null
+  segment_margin:
+    # TODO: Technologies segment operating margin, by forecast year.
+    # Driver: mix of GDIT (services, lower margin) vs. Mission Systems
+    # (products, higher margin) within the segment.
+    null
+
+Corporate:
+  tax_rate:
+    # TODO: effective tax rate assumption, by forecast year.
+    # Driver: recent effective rate from the tax footnote, adjusted only
+    # for a specific known change (e.g. legislated rate change).
+    null
+  capex_pct_of_revenue:
+    # TODO: consolidated capex as a % of revenue, by forecast year.
+    # Driver: capacity expansion needs (esp. Marine Systems shipyard
+    # investment, Combat Systems production-rate ramp) may push this above
+    # the historical average — don't default to a flat historical %.
+    null
+  da_schedule:
+    # TODO: depreciation & amortization, by forecast year (or a method,
+    # e.g. % of gross PP&E, to derive it).
+    # Driver: should roughly track the capex build and existing asset base
+    # — check consistency with capex_pct_of_revenue above, don't set
+    # independently.
+    null
+  net_working_capital_days:
+    # TODO: net working capital, expressed as a days metric (e.g. days
+    # sales outstanding / days in inventory net of advances), by forecast
+    # year.
+    # Driver: contract structure (progress payments/advances on defense
+    # contracts) makes GD's working capital dynamics unlike a typical
+    # industrial — base this on actual reported NWC behavior, not a
+    # generic DSO/DIO/DPO template.
+    null
+  pension_contributions:
+    # TODO: expected cash pension contributions, by forecast year.
+    # Driver: funded status and any minimum funding requirement disclosed
+    # in the pension footnote — a real cash outflow, not a P&L-only item.
+    null
+  buyback_pace:
+    # TODO: share repurchase dollars (or % of FCF), by forecast year.
+    # Driver: historical capital allocation pattern and any disclosed
+    # authorization headroom — check against actual repurchase history,
+    # don't assume continuation without checking capacity.
+    null
+  share_count:
+    # TODO: starting diluted share count, plus the mechanic for how
+    # buyback_pace above reduces it year over year.
+    # Driver: needed to bridge equity value to per-share value; must be
+    # consistent with buyback_pace, not set independently of it.
+    null
+  net_debt:
+    # TODO: starting net debt (total debt less cash), and how it evolves
+    # with FCF, buybacks, and pension contributions over the forecast.
+    # Driver: feeds both the WACC market-value weights and the equity
+    # value bridge in dcf.py — must be the actual reported balance, not a
+    # rounded or estimated figure.
+    null
