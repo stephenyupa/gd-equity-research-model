@@ -1,0 +1,79 @@
+period,segment,metric,value,unit,source
+Q2_2026,Aerospace,revenue,3525,USD_millions,manifest#1 Exhibit C
+Q2_2026,Aerospace,operating_earnings,510,USD_millions,manifest#1 Exhibit C
+Q2_2026,Aerospace,operating_margin,0.145,ratio,manifest#1 Exhibit C
+Q2_2026,Aerospace,total_backlog,23977,USD_millions,manifest#1 Exhibit H
+Q2_2026,Aerospace,funded_backlog,22992,USD_millions,manifest#1 Exhibit H
+Q2_2026,Aerospace,unfunded_backlog,985,USD_millions,manifest#1 Exhibit H
+Q2_2026,Aerospace,estimated_potential_contract_value,1170,USD_millions,manifest#1 Exhibit H
+Q2_2026,Aerospace,book_to_bill,1.5,ratio,manifest#1 Exhibit G
+Q2_2026,Marine_Systems,revenue,4660,USD_millions,manifest#1 Exhibit C
+Q2_2026,Marine_Systems,operating_earnings,342,USD_millions,manifest#1 Exhibit C
+Q2_2026,Marine_Systems,operating_margin,0.073,ratio,manifest#1 Exhibit C
+Q2_2026,Marine_Systems,total_backlog,65182,USD_millions,manifest#1 Exhibit H
+Q2_2026,Marine_Systems,funded_backlog,42356,USD_millions,manifest#1 Exhibit H
+Q2_2026,Marine_Systems,unfunded_backlog,22826,USD_millions,manifest#1 Exhibit H
+Q2_2026,Marine_Systems,estimated_potential_contract_value,7442,USD_millions,manifest#1 Exhibit H
+Q2_2026,Combat_Systems,revenue,2290,USD_millions,manifest#1 Exhibit C
+Q2_2026,Combat_Systems,operating_earnings,318,USD_millions,manifest#1 Exhibit C
+Q2_2026,Combat_Systems,operating_margin,0.139,ratio,manifest#1 Exhibit C
+Q2_2026,Combat_Systems,total_backlog,29350,USD_millions,manifest#1 Exhibit H
+Q2_2026,Combat_Systems,funded_backlog,27507,USD_millions,manifest#1 Exhibit H
+Q2_2026,Combat_Systems,unfunded_backlog,1843,USD_millions,manifest#1 Exhibit H
+Q2_2026,Combat_Systems,estimated_potential_contract_value,10847,USD_millions,manifest#1 Exhibit H
+Q2_2026,Combat_Systems,book_to_bill,2.1,ratio,manifest#3 transcript (Novakovic prepared remarks)
+Q2_2026,Technologies,revenue,3619,USD_millions,manifest#1 Exhibit C
+Q2_2026,Technologies,operating_earnings,339,USD_millions,manifest#1 Exhibit C
+Q2_2026,Technologies,operating_margin,0.094,ratio,manifest#1 Exhibit C
+Q2_2026,Technologies,total_backlog,17989,USD_millions,manifest#1 Exhibit H
+Q2_2026,Technologies,funded_backlog,11256,USD_millions,manifest#1 Exhibit H
+Q2_2026,Technologies,unfunded_backlog,6733,USD_millions,manifest#1 Exhibit H
+Q2_2026,Technologies,estimated_potential_contract_value,30945,USD_millions,manifest#1 Exhibit H
+Q2_2026,Technologies,book_to_bill,1.1,ratio,manifest#3 transcript (Novakovic prepared remarks)
+Q1_2026,Aerospace,revenue,3279,USD_millions,"derived: H1_2026 (Exhibit D, 6804) minus Q2_2026 (Exhibit C, 3525)"
+Q1_2026,Aerospace,operating_earnings,493,USD_millions,"derived: H1_2026 (Exhibit D, 1003) minus Q2_2026 (Exhibit C, 510)"
+Q1_2026,Aerospace,total_backlog,23307,USD_millions,manifest#1 Exhibit H (Total Estimated Contract Value col excluded; using Total Backlog)
+Q1_2026,Aerospace,funded_backlog,21172,USD_millions,manifest#1 Exhibit H
+Q1_2026,Aerospace,unfunded_backlog,1095,USD_millions,manifest#1 Exhibit H
+Q1_2026,Marine_Systems,revenue,4343,USD_millions,"derived: H1_2026 (Exhibit D, 9003) minus Q2_2026 (Exhibit C, 4660)"
+Q1_2026,Marine_Systems,operating_earnings,316,USD_millions,"derived: H1_2026 (Exhibit D, 658) minus Q2_2026 (Exhibit C, 342)"
+Q1_2026,Marine_Systems,total_backlog,63971,USD_millions,manifest#1 Exhibit H
+Q1_2026,Marine_Systems,funded_backlog,40598,USD_millions,manifest#1 Exhibit H
+Q1_2026,Marine_Systems,unfunded_backlog,23373,USD_millions,manifest#1 Exhibit H
+Q1_2026,Combat_Systems,revenue,2283,USD_millions,"derived: H1_2026 (Exhibit D, 4573) minus Q2_2026 (Exhibit C, 2290)"
+Q1_2026,Combat_Systems,operating_earnings,310,USD_millions,"derived: H1_2026 (Exhibit D, 628) minus Q2_2026 (Exhibit C, 318)"
+Q1_2026,Combat_Systems,total_backlog,26915,USD_millions,manifest#1 Exhibit H
+Q1_2026,Combat_Systems,funded_backlog,25532,USD_millions,manifest#1 Exhibit H
+Q1_2026,Combat_Systems,unfunded_backlog,1383,USD_millions,manifest#1 Exhibit H
+Q1_2026,Technologies,revenue,3576,USD_millions,"derived: H1_2026 (Exhibit D, 7195) minus Q2_2026 (Exhibit C, 3619)"
+Q1_2026,Technologies,operating_earnings,339,USD_millions,"derived: H1_2026 (Exhibit D, 678) minus Q2_2026 (Exhibit C, 339)"
+Q1_2026,Technologies,total_backlog,17687,USD_millions,manifest#1 Exhibit H
+Q1_2026,Technologies,funded_backlog,10818,USD_millions,manifest#1 Exhibit H
+Q1_2026,Technologies,unfunded_backlog,6869,USD_millions,manifest#1 Exhibit H
+Q2_2025,Aerospace,revenue,3062,USD_millions,manifest#1 Exhibit C (prior-year column)
+Q2_2025,Aerospace,operating_earnings,403,USD_millions,manifest#1 Exhibit C (prior-year column)
+Q2_2025,Aerospace,operating_margin,0.132,ratio,manifest#1 Exhibit C (prior-year column)
+Q2_2025,Aerospace,total_backlog,19903,USD_millions,manifest#1 Exhibit H
+Q2_2025,Aerospace,funded_backlog,18676,USD_millions,manifest#1 Exhibit H
+Q2_2025,Aerospace,unfunded_backlog,1227,USD_millions,manifest#1 Exhibit H
+Q2_2025,Marine_Systems,revenue,4220,USD_millions,manifest#1 Exhibit C (prior-year column)
+Q2_2025,Marine_Systems,operating_earnings,291,USD_millions,manifest#1 Exhibit C (prior-year column)
+Q2_2025,Marine_Systems,operating_margin,0.069,ratio,manifest#1 Exhibit C (prior-year column)
+Q2_2025,Marine_Systems,total_backlog,52972,USD_millions,manifest#1 Exhibit H
+Q2_2025,Marine_Systems,funded_backlog,39298,USD_millions,manifest#1 Exhibit H
+Q2_2025,Marine_Systems,unfunded_backlog,13674,USD_millions,manifest#1 Exhibit H
+Q2_2025,Combat_Systems,revenue,2283,USD_millions,manifest#1 Exhibit C (prior-year column)
+Q2_2025,Combat_Systems,operating_earnings,324,USD_millions,manifest#1 Exhibit C (prior-year column)
+Q2_2025,Combat_Systems,operating_margin,0.142,ratio,manifest#1 Exhibit C (prior-year column)
+Q2_2025,Combat_Systems,total_backlog,16577,USD_millions,manifest#1 Exhibit H
+Q2_2025,Combat_Systems,funded_backlog,15961,USD_millions,manifest#1 Exhibit H
+Q2_2025,Combat_Systems,unfunded_backlog,616,USD_millions,manifest#1 Exhibit H
+Q2_2025,Technologies,revenue,3476,USD_millions,manifest#1 Exhibit C (prior-year column)
+Q2_2025,Technologies,operating_earnings,332,USD_millions,manifest#1 Exhibit C (prior-year column)
+Q2_2025,Technologies,operating_margin,0.096,ratio,manifest#1 Exhibit C (prior-year column)
+Q2_2025,Technologies,total_backlog,14230,USD_millions,manifest#1 Exhibit H
+Q2_2025,Technologies,funded_backlog,9945,USD_millions,manifest#1 Exhibit H
+Q2_2025,Technologies,unfunded_backlog,4285,USD_millions,manifest#1 Exhibit H
+Q2_2026,Corporate,operating_earnings,-49,USD_millions,manifest#1 Exhibit C
+Q1_2026,Corporate,operating_earnings,-38,USD_millions,"derived: H1_2026 (Exhibit D, -87) minus Q2_2026 (Exhibit C, -49)"
+Q2_2025,Corporate,operating_earnings,-45,USD_millions,manifest#1 Exhibit C (prior-year column)

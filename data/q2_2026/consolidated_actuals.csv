@@ -1,0 +1,50 @@
+period,metric,value,unit,source
+Q2_2026,revenue,14094,USD_millions,manifest#1 Exhibit A
+Q2_2026,operating_earnings,1460,USD_millions,manifest#1 Exhibit A
+Q2_2026,operating_margin,0.104,ratio,manifest#1 press release headline / Exhibit C total
+Q2_2026,net_earnings,1160,USD_millions,manifest#1 Exhibit A
+Q2_2026,eps_diluted,4.24,USD,manifest#1 Exhibit A
+Q2_2026,eps_basic,4.29,USD,manifest#1 Exhibit A
+Q2_2026,diluted_shares,273.5,millions,manifest#1 Exhibit A
+Q2_2026,interest_net,-49,USD_millions,manifest#1 Exhibit A
+Q2_2026,income_tax_provision,-247,USD_millions,manifest#1 Exhibit A
+Q2_2026,operating_cash_flow,1880,USD_millions,manifest#1 Exhibit G
+Q2_2026,capex,234,USD_millions,manifest#1 press release body / Exhibit G
+Q2_2026,free_cash_flow,1646,USD_millions,manifest#1 Exhibit G
+Q2_2026,dividends_paid,429,USD_millions,manifest#1 press release body (quarter figure; NOTE Exhibit F shows six-month dividends of 834)
+Q2_2026,total_debt,7516,USD_millions,manifest#1 Exhibit G (as of 2026-07-05)
+Q2_2026,net_debt,3183,USD_millions,manifest#1 Exhibit G (as of 2026-07-05)
+Q2_2026,cash_and_equivalents,4333,USD_millions,manifest#1 Exhibit E (as of 2026-07-05)
+Q2_2026,total_backlog,136498,USD_millions,manifest#1 Exhibit H
+Q2_2026,funded_backlog,104111,USD_millions,manifest#1 Exhibit H
+Q2_2026,unfunded_backlog,32387,USD_millions,manifest#1 Exhibit H
+Q2_2026,estimated_potential_contract_value,50404,USD_millions,manifest#1 Exhibit H
+Q2_2026,total_estimated_contract_value,186902,USD_millions,manifest#1 Exhibit H
+Q2_2026,book_to_bill_company_wide,1.4,ratio,manifest#1 press release headline
+Q2_2026,book_to_bill_defense_segments,1.4,ratio,manifest#1 press release body
+Q2_2026,book_to_bill_aerospace,1.5,ratio,manifest#1 press release body / Exhibit G
+Q2_2026,gulfstream_deliveries,41,units,manifest#1 Exhibit G
+Q2_2026,eps_diluted_consensus_public_reporting,3.93,USD,"secondary source (public financial-media aggregation of ""Wall Street estimates"" per WebSearch results) -- NOT a verified primary consensus data feed; treat as directional only"
+Q2_2026,revenue_consensus_public_reporting,13470,USD_millions,"secondary source (public financial-media aggregation of ""Wall Street estimates"" per WebSearch results) -- NOT a verified primary consensus data feed; treat as directional only"
+H1_2026,revenue,27575,USD_millions,manifest#1 Exhibit B
+H1_2026,operating_earnings,2880,USD_millions,manifest#1 Exhibit B
+H1_2026,net_earnings,2285,USD_millions,manifest#1 Exhibit B
+H1_2026,eps_diluted,8.35,USD,manifest#1 Exhibit B
+H1_2026,operating_cash_flow,4035,USD_millions,manifest#1 Exhibit F
+H1_2026,capex,437,USD_millions,manifest#1 Exhibit F
+H1_2026,free_cash_flow,3598,USD_millions,manifest#1 Exhibit G
+Q1_2026,revenue,13481,USD_millions,"derived: H1_2026 (Exhibit B, 27575) minus Q2_2026 (Exhibit A, 14094)"
+Q1_2026,operating_earnings,1420,USD_millions,"derived: H1_2026 (Exhibit B, 2880) minus Q2_2026 (Exhibit A, 1460)"
+Q1_2026,net_earnings,1125,USD_millions,"derived: H1_2026 (Exhibit B, 2285) minus Q2_2026 (Exhibit A, 1160)"
+Q1_2026,total_backlog,130840,USD_millions,manifest#1 Exhibit H
+Q1_2026,funded_backlog,98120,USD_millions,manifest#1 Exhibit H
+Q1_2026,unfunded_backlog,32720,USD_millions,manifest#1 Exhibit H
+Q2_2025,revenue,13041,USD_millions,manifest#1 Exhibit A (prior-year column)
+Q2_2025,operating_earnings,1305,USD_millions,manifest#1 Exhibit A (prior-year column)
+Q2_2025,operating_margin,0.100,ratio,manifest#1 Exhibit C total (prior-year column)
+Q2_2025,net_earnings,1014,USD_millions,manifest#1 Exhibit A (prior-year column)
+Q2_2025,eps_diluted,3.74,USD,manifest#1 Exhibit A (prior-year column)
+Q2_2025,diluted_shares,270.9,millions,manifest#1 Exhibit A (prior-year column)
+Q2_2025,total_backlog,103682,USD_millions,manifest#1 Exhibit H
+Q2_2025,funded_backlog,83880,USD_millions,manifest#1 Exhibit H
+Q2_2025,unfunded_backlog,19802,USD_millions,manifest#1 Exhibit H

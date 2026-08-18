@@ -1,0 +1,18 @@
+metric,segment,value_low,value_high,unit,as_of,source
+eps_diluted_guidance,Consolidated,16.80,16.90,USD,2026-07-29 (Q2 call),"manifest#3 transcript (Novakovic: ""an increased EPS forecast of $16.80 to $16.90"")"
+eps_diluted_guidance_prior,Consolidated,16.45,16.55,USD,2026-04 (Q1 call),manifest#3 transcript (Novakovic recap of April guidance)
+eps_diluted_guidance_original,Consolidated,16.10,16.20,USD,2026-01 (initial FY26 guidance),manifest#3 transcript (Novakovic recap of January guidance)
+revenue_guidance,Consolidated,55700,55700,USD_millions,2026-07-29 (Q2 call),"manifest#3 transcript; manifest#2 10-Q MD&A does not restate this consolidated figure directly, sum of segment guidance below = 55700"
+operating_margin_guidance,Consolidated,0.105,0.105,ratio,2026-07-29 (Q2 call),manifest#3 transcript
+effective_tax_rate_guidance,Consolidated,0.175,0.175,ratio,2026-07-29 (Q2 10-Q MD&A),"manifest#2 10-Q MD&A (""we anticipate a full-year effective tax rate of approximately 17.5%"")"
+net_interest_expense_guidance,Consolidated,270,270,USD_millions,2026-07-29 (Q2 10-Q MD&A),"manifest#2 10-Q MD&A (""we expect net interest expense to be approximately $270"")"
+revenue_guidance,Aerospace,13800,13800,USD_millions,2026-07-29,"manifest#2 10-Q MD&A and manifest#3 transcript (both state ""approximately $13.8 billion"")"
+operating_margin_guidance,Aerospace,0.147,0.147,ratio,2026-07-29,"manifest#2 10-Q MD&A and manifest#3 transcript (both state ""approximately 14.7%"")"
+revenue_guidance,Marine_Systems,18000,18000,USD_millions,2026-07-29,"manifest#2 10-Q MD&A and manifest#3 transcript (both state ""approximately $18 billion"")"
+operating_margin_guidance,Marine_Systems,0.074,0.074,ratio,2026-07-29,"manifest#2 10-Q MD&A and manifest#3 transcript (both state ""approximately 7.4%"")"
+revenue_guidance,Combat_Systems,9800,9800,USD_millions,2026-07-29,"manifest#2 10-Q MD&A and manifest#3 transcript (both state ""approximately $9.8 billion"")"
+operating_margin_guidance,Combat_Systems,0.138,0.138,ratio,2026-07-29,"manifest#2 10-Q MD&A and manifest#3 transcript (both state ""approximately 13.8%"")"
+revenue_guidance,Technologies,14100,14100,USD_millions,2026-07-29,"manifest#2 10-Q MD&A and manifest#3 transcript (both state ""approximately $14.1 billion"")"
+operating_margin_guidance,Technologies,0.094,0.094,ratio,2026-07-29,"manifest#2 10-Q MD&A and manifest#3 transcript (both state ""approximately 9.4%"")"
+gulfstream_deliveries_guidance,Aerospace,160,160,units,2026-07-29,"manifest#3 transcript (Novakovic: ""Gulfstream will still deliver about 160 airplanes"")"
+capex_guidance,Corporate,NULL,NULL,pct_of_revenue,2026-07-29,"manifest#1 press release body cuts off mid-sentence (""management expecting full-year spending between 3."") -- TODO: figure incomplete in extracted transcript text, re-verify against slides or replay before using"
